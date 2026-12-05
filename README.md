@@ -1,3 +1,8 @@
+> **This project has moved.** It now lives in
+> [qzhlmka/big-caring-group-assessment](https://github.com/qzhlmka/big-caring-group-assessment/tree/main/healthlink)
+> together with the other part of the assessment, served as one site with a tab for each
+> (`./run.sh`). This repository is kept for reference and is no longer updated.
+
 # HealthLink: Book a Doctor Consultation
 
 Part 1 of the AI/Automation Engineer assessment. Patients browse doctors, book a
